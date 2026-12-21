@@ -1,0 +1,213 @@
+Manifest-Version: 1.0
+Built-By: Generated-by-ADT
+Created-By: Android Gradle 2.3.3
+
+Name: AndroidManifest.xml
+SHA1-Digest: 6xyf9Xb1+JFRKuPZ/H7wvEIgSks=
+
+Name: assets/www/assets/fonts/ionicons.eot
+SHA1-Digest: UzcGPr5qZbRxE/eJuC4MlnXMRNc=
+
+Name: assets/www/assets/fonts/ionicons.scss
+SHA1-Digest: ywH774KHMjwBltiJrD9aODt/wZo=
+
+Name: assets/www/assets/fonts/ionicons.svg
+SHA1-Digest: Mbg/nrqV2St/gvxMbA92Hnu19Z8=
+
+Name: assets/www/assets/fonts/ionicons.ttf
+SHA1-Digest: D3lWcE/mG0nEHqGiIFEkD3AKK0Q=
+
+Name: assets/www/assets/fonts/ionicons.woff
+SHA1-Digest: 0ocalkrbgCf5t2XDpT+V0TkvKz8=
+
+Name: assets/www/assets/fonts/ionicons.woff2
+SHA1-Digest: eApJg7kU998bJ9ej8VCz3OJ63ao=
+
+Name: assets/www/assets/fonts/noto-sans-bold.ttf
+SHA1-Digest: VjvZgsz1sFxiNMQKV1jdovGRYPs=
+
+Name: assets/www/assets/fonts/noto-sans-bold.woff
+SHA1-Digest: Ize8i9CbRr1ngscDVtBHRabDlKc=
+
+Name: assets/www/assets/fonts/noto-sans-regular.ttf
+SHA1-Digest: gwlTxnjmpQaXEIqch9IpzvEwl1o=
+
+Name: assets/www/assets/fonts/noto-sans-regular.woff
+SHA1-Digest: q+qHOMXsbtOmlCzvXEiKE9MOx+E=
+
+Name: assets/www/assets/fonts/noto-sans.scss
+SHA1-Digest: EploxEmrzS6JjXiek25ICv5xzQE=
+
+Name: assets/www/assets/fonts/roboto-bold.ttf
+SHA1-Digest: yTy262p1p/QxL9K6/lurf7rfEtk=
+
+Name: assets/www/assets/fonts/roboto-bold.woff
+SHA1-Digest: YieZSJ6X5BjIlny/HgEdzoNOFPo=
+
+Name: assets/www/assets/fonts/roboto-bold.woff2
+SHA1-Digest: lAbeJkaiUq8VPjx+CAcdpT2opZE=
+
+Name: assets/www/assets/fonts/roboto-light.ttf
+SHA1-Digest: 8joEE/3XARd1LPc2edLFhnCV6qw=
+
+Name: assets/www/assets/fonts/roboto-light.woff
+SHA1-Digest: mHcxYm/u/BQM8X//Qb0yEzEtb5k=
+
+Name: assets/www/assets/fonts/roboto-light.woff2
+SHA1-Digest: DB3NYdb13cdoFc6cDxLbTrimoBQ=
+
+Name: assets/www/assets/fonts/roboto-medium.ttf
+SHA1-Digest: YgSBN0xwXw5uOH0oHmaislBhFEU=
+
+Name: assets/www/assets/fonts/roboto-medium.woff
+SHA1-Digest: MIeyABWSUXDmXPK2wf2/DNTsOzs=
+
+Name: assets/www/assets/fonts/roboto-medium.woff2
+SHA1-Digest: ODo5Z9q460GSWdFMdVeS2alYY0Y=
+
+Name: assets/www/assets/fonts/roboto-regular.ttf
+SHA1-Digest: iee/JxkNYse1CNySxwEsEYBFj04=
+
+Name: assets/www/assets/fonts/roboto-regular.woff
+SHA1-Digest: STKhtVvU86PcyV2zPsB7pynobGE=
+
+Name: assets/www/assets/fonts/roboto-regular.woff2
+SHA1-Digest: xdU+YqR2Fpus2XRZ+BcsB3aYjYw=
+
+Name: assets/www/assets/fonts/roboto.scss
+SHA1-Digest: mVn8X55jqWJGRnt+TQeFdxp1qk4=
+
+Name: assets/www/assets/icon/favicon.ico
+SHA1-Digest: x3lRKHSpk9p38F301+Ktm14/9DM=
+
+Name: assets/www/assets/img/logo_white.svg
+SHA1-Digest: Lhg74Dky+j2HP84WWS51J6GZCKk=
+
+Name: assets/www/build/main.css
+SHA1-Digest: efjKU1ejsmg3MBLGQRLh/x9KChk=
+
+Name: assets/www/build/main.js
+SHA1-Digest: Glv8qHut1A6lkxm8RWzfizWvzFg=
+
+Name: assets/www/build/polyfills.js
+SHA1-Digest: KJUbrNXf+x+QN2B3p/mFMhlDz1A=
+
+Name: assets/www/build/sw-toolbox.js
+SHA1-Digest: T1qyFAGAzjWMGMIjeesugfjtGAw=
+
+Name: assets/www/build/vendor.js
+SHA1-Digest: cMCdrlgVfu9t9o1OOotfyGqwc9Q=
+
+Name: assets/www/cordova-js-src/android/nativeapiprovider.js
+SHA1-Digest: FVwW8q5pXNyqdiSUoAgfev5NTHs=
+
+Name: assets/www/cordova-js-src/android/promptbasednativeapi.js
+SHA1-Digest: WY63KRIwUfBJT7ADJajHaAGlUMA=
+
+Name: assets/www/cordova-js-src/exec.js
+SHA1-Digest: A7BC4etS9bFIzKKjf8xg4jH3oqM=
+
+Name: assets/www/cordova-js-src/platform.js
+SHA1-Digest: /mJ5H2qTR9Bi2LjUspEVgxlBB+g=
+
+Name: assets/www/cordova-js-src/plugin/android/app.js
+SHA1-Digest: f7p1rHw6kBqunadJYz5vUi7ZElM=
+
+Name: assets/www/cordova.js
+SHA1-Digest: n9PMdT21EyvGxmSQFCNcl9Sk3g0=
+
+Name: assets/www/cordova_plugins.js
+SHA1-Digest: 5aVx0SbfrkOeNiJ61t8rWJpR6MI=
+
+Name: assets/www/index.html
+SHA1-Digest: ch8Xjskpu3SLZntjTAb0wS9Q+XM=
+
+Name: assets/www/manifest.json
+SHA1-Digest: HR505fpvAsEq+F1n9SBsE8vpVSQ=
+
+Name: assets/www/plugins/cordova-plugin-device/www/device.js
+SHA1-Digest: DgD9WKGqlbNViEZBSi4Wenbl/uM=
+
+Name: assets/www/plugins/cordova-plugin-inapppurchase/www/index-androi
+ d.js
+SHA1-Digest: AWB7TODBY9d+XakXN7lfiuniZNo=
+
+Name: assets/www/plugins/cordova-plugin-splashscreen/www/splashscreen.
+ js
+SHA1-Digest: n2E0W8B/grOxM2ORx/haAYOWIcA=
+
+Name: assets/www/plugins/cordova-plugin-statusbar/www/statusbar.js
+SHA1-Digest: hDT++3ZaOTp3t16AAFAibxtovj0=
+
+Name: assets/www/plugins/ionic-plugin-keyboard/www/android/keyboard.js
+SHA1-Digest: gUndp8NYZgEtqC5lnJ47rGaPCYc=
+
+Name: assets/www/service-worker.js
+SHA1-Digest: 8DWPjDE+KUAAOpkE8WdqX6l5YS8=
+
+Name: classes.dex
+SHA1-Digest: HtA3XUkYGOZNdLtefVgTOTpJJiM=
+
+Name: com/android/vending/billing/IInAppBillingService.aidl
+SHA1-Digest: c3Il0B/vW5VI0beo+CYauHzihkA=
+
+Name: res/drawable-land-hdpi-v4/screen.png
+SHA1-Digest: UWFhrqdybCbSm+TZbPagpWqSXS8=
+
+Name: res/drawable-land-ldpi-v4/screen.png
+SHA1-Digest: xZ0lPruPS3YN2uGkPrV/du+6zws=
+
+Name: res/drawable-land-mdpi-v4/screen.png
+SHA1-Digest: Fk+pZ9BCpaAEgX2YfDG0ZZdliOg=
+
+Name: res/drawable-land-xhdpi-v4/screen.png
+SHA1-Digest: knHDt8TGv8szFaQOimxR00cQik8=
+
+Name: res/drawable-land-xxhdpi-v4/screen.png
+SHA1-Digest: Cymzxpw+iJTzISeBKu8s0PO2TJU=
+
+Name: res/drawable-land-xxxhdpi-v4/screen.png
+SHA1-Digest: vB3Jt2RKiQn6gCOE3v3V8y2uMaA=
+
+Name: res/drawable-port-hdpi-v4/screen.png
+SHA1-Digest: 38lWH7qZ7ZaTiDmUX27q7BVv4mk=
+
+Name: res/drawable-port-ldpi-v4/screen.png
+SHA1-Digest: 3IINwWwKhCYEEYvN4PvM7L+wnBQ=
+
+Name: res/drawable-port-mdpi-v4/screen.png
+SHA1-Digest: EDsfxuTE5dXYskzmmLuyrJ4KfPk=
+
+Name: res/drawable-port-xhdpi-v4/screen.png
+SHA1-Digest: cA63zgrrPsAIVhrgZq2JcQF8oY0=
+
+Name: res/drawable-port-xxhdpi-v4/screen.png
+SHA1-Digest: ejiRh2TkfmJbBrR8sUEmLjw8Baw=
+
+Name: res/drawable-port-xxxhdpi-v4/screen.png
+SHA1-Digest: S/R+DZMzYf3BVyXn17KDUAVwBLI=
+
+Name: res/mipmap-hdpi-v4/icon.png
+SHA1-Digest: scqK5MUrnE1WL0aJzmZ6dUs/WIs=
+
+Name: res/mipmap-ldpi-v4/icon.png
+SHA1-Digest: Ng1sZwvmEb4zjcDeeQGylc8QUsU=
+
+Name: res/mipmap-mdpi-v4/icon.png
+SHA1-Digest: Fa0kk8BX+OylnhvUUWxVh9ZrFZM=
+
+Name: res/mipmap-xhdpi-v4/icon.png
+SHA1-Digest: ONc1AYFz9OWRIZZ0N6ts9QuG4xk=
+
+Name: res/mipmap-xxhdpi-v4/icon.png
+SHA1-Digest: pW5SjeB/4Xlnjg2aT4OOukZHifE=
+
+Name: res/mipmap-xxxhdpi-v4/icon.png
+SHA1-Digest: XbWml1j6OSa6307eIAtNK4cOuXc=
+
+Name: res/xml/config.xml
+SHA1-Digest: bqwA8j57wSLUPNfCQ99P3xNQBYo=
+
+Name: resources.arsc
+SHA1-Digest: o7HcEjU/Cl0zyBFSSXIeGMVA/6g=
+
