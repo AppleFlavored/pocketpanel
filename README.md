@@ -1,6 +1,6 @@
 # pocketpanel
-This is a project that aims to return the [Minehut](https://minehut.com/)
-app (`com.minehut.pocketpanel`) back to a functional state.
+This repository contains modified assets for the [Minehut](https://minehut.com/)
+app and barebones API.
 
 ## Background
 The Minehut app was initally released on October 2, 2017 for creating free
