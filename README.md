@@ -1,6 +1,8 @@
 # pocketpanel
 This repository contains modified assets for the [Minehut](https://minehut.com/)
-app and barebones API.
+app and a barebones API.
+
+For unmodified assets extracted from the latest APK, [see here](https://github.com/AppleFlavored/mh-archive/tree/main/minehut-app/www).
 
 ## Background
 The Minehut app was initally released on October 2, 2017 for creating free
